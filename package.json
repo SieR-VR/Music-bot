@@ -1,26 +1,36 @@
 {
-    "name": "music-bot",
-    "main": "main.js",
-    "author": "ZerioDev",
-    "version": "8.0.0",
-    "repository": "https://github.com/ZerioDev/Music-bot.git",
-    "description": "A complete code to download for a cool Discord music bot.",
-    "scripts": {
-        "start": "node main.js"
-    },
-    "dependencies": {
-        "@discord-player/extractor": "7.1.0",
-        "@discordjs/opus": "0.10.0",
-        "@distube/ytdl-core": "^4.16.8",
-        "@evan/opus": "^1.0.3",
-        "bgutils-js": "^3.2.0",
-        "discord-player": "7.1.0",
-        "discord-player-youtubei": "1.4.5",
-        "discord.js": "^14.13.0",
-        "dotenv": "^16.4.5",
-        "ffmpeg-static": "^5.0.2",
-        "ms": "^3.0.0-canary.1",
-        "play-dl": "^1.9.6",
-        "translate": "^3.0.0"
-    }
+  "name": "music-bot",
+  "main": "main.js",
+  "author": "ZerioDev",
+  "version": "8.0.0",
+  "repository": "https://github.com/ZerioDev/Music-bot.git",
+  "description": "A complete code to download for a cool Discord music bot.",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@discord-player/extractor": "7.1.0",
+    "@discordjs/opus": "0.10.0",
+    "@distube/ytdl-core": "^4.16.8",
+    "@evan/opus": "^1.0.3",
+    "bgutils-js": "^3.2.0",
+    "discord-player": "7.1.0",
+    "discord-player-youtubei": "1.4.5",
+    "discord.js": "^14.13.0",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.0.2",
+    "ms": "^3.0.0-canary.1",
+    "play-dl": "^1.9.6",
+    "translate": "^3.0.0"
+  },
+  "packageManager": "pnpm@10.15.0+sha512.486ebc259d3e999a4e8691ce03b5cac4a71cbeca39372a9b762cb500cfdf0873e2cb16abe3d951b1ee2cf012503f027b98b6584e4df22524e0c7450d9ec7aa7b",
+  "devDependencies": {
+    "@types/bun": "^1.2.21",
+    "@types/node": "^24.3.1",
+    "eslint": "^9.35.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2"
+  },
+  "private": true
 }
